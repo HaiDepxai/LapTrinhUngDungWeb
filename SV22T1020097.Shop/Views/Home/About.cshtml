@@ -1,0 +1,81 @@
+@{
+    ViewData["Title"] = "Giới thiệu";
+}
+
+<div class="about-page">
+    <div class="about-band">
+        <div class="container py-5">
+            <nav aria-label="breadcrumb" class="mb-3">
+                <ol class="breadcrumb mb-0">
+                    <li class="breadcrumb-item"><a asp-controller="Home" asp-action="Index">Trang chủ</a></li>
+                    <li class="breadcrumb-item active" aria-current="page">Giới thiệu</li>
+                </ol>
+            </nav>
+            <div class="row align-items-center g-4">
+                <div class="col-lg-7 reveal">
+                    <p class="about-band__eyebrow text-uppercase small fw-bold mb-2">Về chúng tôi</p>
+                    <h1 class="about-band__title display-6 fw-bold mb-3">TĐH Toys — niềm vui trong từng món đồ chơi</h1>
+                    <p class="about-band__lead text-muted mb-0">Đồ chơi giáo dục, mô hình và quà tặng được chọn lọc — an toàn, rõ nguồn gốc, giao hàng cẩn thận.</p>
+                </div>
+                <div class="col-lg-5 d-none d-lg-flex justify-content-lg-end reveal">
+                    <div class="about-band__badge-icon" aria-hidden="true"><i class="bi bi-controller"></i></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container py-5">
+        <div class="row g-4 g-lg-5 align-items-start">
+            <div class="col-lg-7 reveal">
+                <h2 class="h4 fw-bold mb-3">Câu chuyện</h2>
+                <p class="text-muted"><strong class="text-dark">TĐH Toys</strong> bắt đầu từ mong muốn mang đến những món đồ chơi chất lượng, phù hợp độ tuổi và sở thích của trẻ — để phụ huynh yên tâm, trẻ thì vui vẻ khám phá.</p>
+                <p class="text-muted mb-0">Chúng tôi làm việc với nhà cung cấp uy tín, mô tả sản phẩm trung thực và hỗ trợ tư vấn nhanh khi bạn cần chọn quà hay đồ chơi phát triển kỹ năng.</p>
+            </div>
+            <div class="col-lg-5 reveal">
+                <div class="about-values card border-0 shadow-sm h-100">
+                    <div class="card-body p-4">
+                        <h3 class="h6 text-uppercase text-muted mb-3">Giá trị cốt lõi</h3>
+                        <ul class="list-unstyled mb-0 about-values__list">
+                            <li class="d-flex gap-3 mb-3">
+                                <span class="about-values__dot"><i class="bi bi-shield-check"></i></span>
+                                <span><strong class="d-block">An toàn</strong><span class="text-muted small">Ưu tiên nhãn hiệu rõ ràng, phù hợp độ tuổi.</span></span>
+                            </li>
+                            <li class="d-flex gap-3 mb-3">
+                                <span class="about-values__dot"><i class="bi bi-truck"></i></span>
+                                <span><strong class="d-block">Giao nhanh</strong><span class="text-muted small">Đóng gói chống sốc — toàn quốc.</span></span>
+                            </li>
+                            <li class="d-flex gap-3">
+                                <span class="about-values__dot"><i class="bi bi-chat-dots"></i></span>
+                                <span><strong class="d-block">Tư vấn</strong><span class="text-muted small">Gợi ý món phù hợp ngân sách &amp; sở thích.</span></span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row g-3 mt-2 reveal-stagger">
+            <div class="col-md-4">
+                <div class="about-pillar text-center p-4 rounded-4 h-100">
+                    <i class="bi bi-puzzle fs-2 text-primary mb-2 d-block"></i>
+                    <h3 class="h6 fw-bold">Đa dạng</h3>
+                    <p class="text-muted small mb-0">Từ nhỏ đến lớn — mô hình, gấu bông, board game.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="about-pillar text-center p-4 rounded-4 h-100">
+                    <i class="bi bi-truck fs-2 text-primary mb-2 d-block"></i>
+                    <h3 class="h6 fw-bold">Giao hàng cẩn thận</h3>
+                    <p class="text-muted small mb-0">Bọc kỹ, thông báo lịch giao.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="about-pillar text-center p-4 rounded-4 h-100">
+                    <i class="bi bi-heart fs-2 text-primary mb-2 d-block"></i>
+                    <h3 class="h6 fw-bold">Tận tâm</h3>
+                    <p class="text-muted small mb-0">TĐH Toys — cùng gia đình chọn niềm vui đúng cách.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

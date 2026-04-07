@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 44" role="img" aria-labelledby="tdhTitle">
+  <title id="tdhTitle">T?H Toys</title>
+  <defs>
+    <linearGradient id="tdhG1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff6b4a"/>
+      <stop offset="100%" stop-color="#ff9f43"/>
+    </linearGradient>
+    <linearGradient id="tdhG2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4ecdc4"/>
+      <stop offset="100%" stop-color="#2d9cdb"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="10" width="16" height="16" rx="3" fill="url(#tdhG1)" transform="rotate(-6 10 18)"/>
+  <rect x="18" y="6" width="12" height="12" rx="2" fill="#ffe066" transform="rotate(10 24 12)"/>
+  <polygon points="36,26 42,12 48,26" fill="url(#tdhG2)"/>
+  <circle cx="42" cy="30" r="3.5" fill="#ff6b4a"/>
+  <text x="56" y="30" font-family="Segoe UI, Nunito, system-ui, sans-serif" font-size="22" font-weight="800" fill="#2b2d42">T?H</text>
+  <text x="118" y="30" font-family="Segoe UI, Nunito, system-ui, sans-serif" font-size="18" font-weight="700" fill="#ff6b4a">Toys</text>
+</svg>
